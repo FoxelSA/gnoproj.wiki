@@ -37,10 +37,10 @@ where focal is the desired focal length in mm.
 
 For Elphel's projection, the syntax is
 
-  ./gnoproj ~/autoconfig_4780364_820484.corr-xml  ~/foxel/git/gnoproj/image/1404374651_319830-10-DECONV-RGB24_EQR.tiff
+    ./gnoproj ~/autoconfig_4780364_820484.corr-xml  ~/foxel/git/gnoproj/image/1404374651_319830-10-DECONV-RGB24_EQR.tiff
 
 and it will create the image 1404374651_319830-10-RECT-SENSOR.tiff in the directory where the EQR image lies. For gnomonic projection with normalized focal, the syntax is
 
-  ./gnoproj ~/autoconfig_4780364_820484.corr-xml  ~/foxel/git/gnoproj/image/1404374651_319830-10-DECONV-RGB24_EQR.tiff 4.50
+    ./gnoproj ~/autoconfig_4780364_820484.corr-xml  ~/foxel/git/gnoproj/image/1404374651_319830-10-DECONV-RGB24_EQR.tiff 4.50
 
 and it will create the image 1404374651_319830-10-RECT-CONFOC.tiff in the directory where the EQR image lies.
