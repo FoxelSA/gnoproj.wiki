@@ -8,7 +8,7 @@ The libgnomonic comes with the following dependencies :
 
 * __libgnomonic 0.2 (v0.2)__ <[libgnomonic repository](https://github.com/FoxelSA/libgnomonic)> (provided as sub-module)
 
-*  __libelphelphg__ <[libelphelphg repository]>(https://github.com/FoxelSA/elphelphg) (provided as sub-module)
+*  __libelphelphg__ <[libelphelphg repository](https://github.com/FoxelSA/elphelphg)> (provided as sub-module)
 
 ## Compilation
 
@@ -27,7 +27,7 @@ In the build directory, to use Elphel gnomonic projection just type
 
     ./gnoproj  <path_to_imagej_elphel_xml>  <path_to_eqr_image> 
 
-to obtain Elphel's gnomonic projection of eqr_image (*-RECT-SENSOR.tiff). To obtain gnomonic projection with normalized focal (*-RECT-CONFOC.tiff), type
+to obtain Elphel's gnomonic projection of eqr_image (image_basename-RECT-SENSOR.tiff). To obtain gnomonic projection with normalized focal (image_basename-RECT-CONFOC.tiff), type
 
     ./gnoproj  <path_to_imagej_elphel_xml>  <path_to_eqr_image> <focal in mm>
 
