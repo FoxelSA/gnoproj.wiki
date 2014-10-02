@@ -27,11 +27,11 @@ In the build directory, to use Elphel gnomonic projection just type
 
     ./gnoproj  <path_to_imagej_elphel_xml>  <path_to_eqr_image> 
 
-to obtain Elphel's gnomonic projection of eqr_image. To obtain gnomonic projection with normalized focal, type
+to obtain Elphel's gnomonic projection of eqr_image (*-RECT-SENSOR.tiff). To obtain gnomonic projection with normalized focal (*-RECT-CONFOC.tiff), type
 
     ./gnoproj  <path_to_imagej_elphel_xml>  <path_to_eqr_image> <focal in mm>
 
-where focal is the desired focal length in mm.
+where focal is the desired focal length in mm. The gnomonic image produced is saved in the directory where the EQR image lies.
 
 ## Examples 
 
