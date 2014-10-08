@@ -4,7 +4,7 @@ This software is made to perform gnomonic projections from equirectangular panor
 
 ## Dependencies
 
-The libgnomonic comes with the following dependencies : 
+The gnoproj software comes with the following dependencies : 
 
 * __libgnomonic 0.2 (v0.2)__ <[libgnomonic repository](https://github.com/FoxelSA/libgnomonic)> (provided as sub-module)
 
