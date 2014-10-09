@@ -31,11 +31,11 @@ command with the correct path of the listOMVG folder !!!
 
 In the build directory, to use Elphel gnomonic projection just type
 
-    ./gnoproj  <path_to_imagej_elphel_xml>  <path_to_eqr_image> 
+    gnoproj  <path_to_imagej_elphel_xml>  <path_to_eqr_image> 
 
 to obtain Elphel's gnomonic projection of eqr_image (image_basename-RECT-SENSOR.tiff). To obtain gnomonic projection with normalized focal (image_basename-RECT-CONFOC.tiff), type
 
-    ./gnoproj  <path_to_imagej_elphel_xml>  <path_to_eqr_image> <focal in mm>
+    gnoproj  <path_to_imagej_elphel_xml>  <path_to_eqr_image> <focal in mm>
 
 where focal is the desired focal length in mm. The gnomonic image produced is saved in the directory where the EQR image lies.
 
@@ -43,10 +43,10 @@ where focal is the desired focal length in mm. The gnomonic image produced is sa
 
 For Elphel's projection, the syntax is
 
-    ./gnoproj ~/autoconfig_4780364_820484.corr-xml  ~/foxel/git/gnoproj/image/1404374651_319830-10-DECONV-RGB24_EQR.tiff
+    gnoproj ~/autoconfig_4780364_820484.corr-xml  ~/foxel/git/gnoproj/image/1404374651_319830-10-DECONV-RGB24_EQR.tiff
 
 and it will create the image 1404374651_319830-10-RECT-SENSOR.tiff in the directory where the EQR image lies. For gnomonic projection with normalized focal, the syntax is
 
-    ./gnoproj ~/autoconfig_4780364_820484.corr-xml  ~/foxel/git/gnoproj/image/1404374651_319830-10-DECONV-RGB24_EQR.tiff 4.50
+    gnoproj ~/autoconfig_4780364_820484.corr-xml  ~/foxel/git/gnoproj/image/1404374651_319830-10-DECONV-RGB24_EQR.tiff 4.50
 
 and it will create the image 1404374651_319830-10-RECT-CONFOC.tiff in the directory where the EQR image lies.
