@@ -21,6 +21,12 @@ To build the binaries using cmake, use the command :
 
     mkdir build; cd build; cmake ../src && make all
 
+Now update your bash with the following command. !!! WARNING !!!  Please update the following
+command with the correct path of the listOMVG folder !!!
+
+    echo 'export PATH=$PATH:/home/user/gnproj/path/gnoproj/build/' >> /home/user/.bashrc 
+    bash
+
 ## Usage
 
 In the build directory, to use Elphel gnomonic projection just type
