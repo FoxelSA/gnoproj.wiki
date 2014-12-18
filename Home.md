@@ -43,10 +43,10 @@ where focal is the desired focal length in mm. The gnomonic image produced is sa
 
 For Elphel's projection, the syntax is
 
-    gnoproj 1404374651_319830-10-DECONV-RGB24_EQR.tiff 00:0E:64:DD:EE:FF 
+    gnoproj 1404374651_319830-10-DECONV-RGB24_EQR.tiff 00-0E-64-DD-EE-FF 
 
 and it will create the image 1404374651_319830-10-RECT-SENSOR.tiff in the directory where the EQR image lies. For gnomonic projection with normalized focal, the syntax is
 
-    gnoproj 1404374651_319830-10-DECONV-RGB24_EQR.tiff 00:0E:64:DD:EE:FF  4.50
+    gnoproj 1404374651_319830-10-DECONV-RGB24_EQR.tiff 00-0E-64-DD-EE-FF  4.50
 
 and it will create the image 1404374651_319830-10-RECT-CONFOC.tiff in the directory where the EQR image lies.
