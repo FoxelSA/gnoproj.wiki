@@ -6,9 +6,9 @@ This software is made to perform gnomonic projections from equirectangular panor
 
 The gnoproj software comes with the following dependencies : 
 
-* __libgnomonic 0.2 (v0.2.1)__ <[libgnomonic repository](https://github.com/FoxelSA/libgnomonic)> (provided as sub-module)
+* __libgnomonic 0.4 __ <[libgnomonic repository](https://github.com/FoxelSA/libgnomonic)> (provided as sub-module)
 
-*  __libfastcal__ <[libfastcal repository](https://github.com/FoxelSA/libfastcal.git)> (provided as sub-module)
+*  __libfastcal 1.1.2 __ <[libfastcal repository](https://github.com/FoxelSA/libfastcal.git)> (provided as sub-module)
 
 ## Compilation
 
@@ -19,7 +19,7 @@ To clone the repository, use the command :
 
 To build the binaries using cmake, use the command : 
 
-    mkdir build; cd build; cmake ../src && make all
+    mkdir build; cd build; cmake .. && make all
 
 Now update your bash with the following command. !!! WARNING !!!  Please update the following
 command with the correct path of the listOMVG folder !!!
