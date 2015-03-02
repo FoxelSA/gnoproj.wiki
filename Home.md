@@ -35,7 +35,16 @@ command with the correct path of the listOMVG folder !!!
 
 ## Usage
 
-In the build directory, to use Elphel gnomonic projection just type
+The general usage of gnoproj is 
+
+    ./gnoproj
+            [-i|--inputEQRImage]
+            [-m|--macAddress]
+            [-o|--outputDirectory]
+            [-d|--mountPoint]
+            [-f|--focal] (in mm)
+
+Example : In the build directory, to use Elphel gnomonic projection just type
 
     gnoproj -i image_name  -o output_directory  -m mac address -d mount point
 
