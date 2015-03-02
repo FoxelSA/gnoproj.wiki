@@ -37,22 +37,22 @@ command with the correct path of the listOMVG folder !!!
 
 In the build directory, to use Elphel gnomonic projection just type
 
-    gnoproj <path_to_eqr_image> <mac address>  <mount point>
+    gnoproj <path_to_eqr_image>  <output_directory>  <mac address>  <mount point>
 
 to obtain Elphel's gnomonic projection of eqr_image (image_basename-RECT-SENSOR.tiff). To obtain gnomonic projection with normalized focal (image_basename-RECT-CONFOC.tiff), type
 
-    gnoproj <path_to_eqr_image>  <mac address>  <mount point>  <focal in mm>
+    gnoproj <path_to_eqr_image>  <output_directory>  <mac address>  <mount point>  <focal in mm>
 
 where focal is the desired focal length in mm. The gnomonic image produced is saved in the directory where the EQR image lies.
 
 ## Examples 
 
-For Elphel's projection, with camera folder mount at /data/, the syntax is
+For Elphel's projection, with camera folder mount at /data/, and an ouput directory ./sensor/ the syntax is
 
-    gnoproj 1404374651_319830-10-DECONV-RGB24_EQR.tiff 00-0E-64-DD-EE-FF /data/
+    gnoproj 1404374651_319830-10-DECONV-RGB24_EQR.tiff ./sensor/ 00-0E-64-DD-EE-FF /data/
 
 and it will create the image 1404374651_319830-10-DECONV-RGB24-RECT-SENSOR.tiff in the directory where the EQR image lies. For gnomonic projection with normalized focal and camera folder mount at /data/, the syntax is
 
-    gnoproj 1404374651_319830-10-DECONV-RGB24_EQR.tiff 00-0E-64-DD-EE-FF  /data/ 4.50
+    gnoproj 1404374651_319830-10-DECONV-RGB24_EQR.tiff ./sensor/ 00-0E-64-DD-EE-FF  /data/ 4.50
 
 and it will create the image 1404374651_319830-10-DECONV-RGB24-RECT-CONFOC.tiff in the directory where the EQR image lies.
