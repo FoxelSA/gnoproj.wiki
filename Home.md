@@ -8,7 +8,7 @@ The gnoproj software comes with the following dependencies :
 
 * __libgnomonic 0.4.1 __ <[libgnomonic repository](https://github.com/FoxelSA/libgnomonic)> (provided as sub-module)
 
-*  __libfastcal 1.2 __ <[libfastcal repository](https://github.com/FoxelSA/libfastcal.git)> (provided as sub-module)
+*  __libfastcal 1.3 __ <[libfastcal repository](https://github.com/FoxelSA/libfastcal.git)> (provided as sub-module)
 
 ## Compilation
 
